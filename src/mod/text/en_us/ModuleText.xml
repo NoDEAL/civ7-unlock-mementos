@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNLOCK_MEMENTOS_NAME">
+			<Text>Unlock Mementos (Multiplayer)</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_UNLOCK_MEMENTOS_DESCRIPTION">
+			<Text>Makes every memento and memento slot selectable, including at multiplayer age transitions. Enabled mods stay active when you host with a loaded game configuration.</Text>
+		</Row>
+	</EnglishText>
+</Database>

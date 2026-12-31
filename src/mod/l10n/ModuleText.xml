@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_UNLOCK_MEMENTOS_NAME" Language="ko_KR">
+			<Text>모든 기념물 사용 (멀티플레이)</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_UNLOCK_MEMENTOS_DESCRIPTION" Language="ko_KR">
+			<Text>멀티플레이 시대 전환을 포함해 모든 기념물과 기념물 칸을 쓸 수 있게 합니다. 저장된 게임 설정을 불러와 방을 만들어도 켜 둔 모드가 빠지지 않습니다.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

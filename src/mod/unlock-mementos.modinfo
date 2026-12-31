@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="unlock-mementos" version="@VERSION@" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_UNLOCK_MEMENTOS_NAME</Name>
+		<Description>LOC_MODULE_UNLOCK_MEMENTOS_DESCRIPTION</Description>
+		<Authors>node</Authors>
+		<Package>Mod</Package>
+		<AffectsSavedGames>1</AffectsSavedGames>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet/>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="unlock-mementos-shell" scope="shell" criteria="always">
+			<Actions>
+				<UIScripts>
+					<Item>ui/unlock-mementos.js</Item>
+					<Item>ui/keep-mods-when-hosting.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="unlock-mementos-game" scope="game" criteria="always">
+			<Actions>
+				<UIScripts>
+					<Item>ui/unlock-mementos.js</Item>
+				</UIScripts>
+				<UpdateDatabase>
+					<Item>data/marker.xml</Item>
+				</UpdateDatabase>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/ModuleText.xml</File>
+		<File>l10n/ModuleText.xml</File>
+	</LocalizedText>
+</Mod>

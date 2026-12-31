@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 게임 규칙에는 영향이 없다. 게임 DB도 바꾸는 모드로 만들어 본게임의 모드 목록에 남게 한다. -->
+<Database>
+	<GlobalParameters>
+		<Replace Name="UNLOCK_MEMENTOS_ACTIVE" Value="1"/>
+	</GlobalParameters>
+</Database>
